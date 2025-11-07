@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.build/
+.dist/
+
+# Virtual env
+venv/
+.env/
+.venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# App outputs
+api_out/
+agent_out/
+*.log
+
+# Notebooks/large caches
+.ipynb_checkpoints/
+
+# Postman
+*.postman_collection.json # (keep if you export intentionally)
+
+# Local config (if you ever add)
+*.env
+.env.*
