@@ -1,0 +1,19 @@
+# Python / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual env
+venv/
+.env/
+.venv/
+
+# Outputs
+api_out/
+agent_out/
+*.log
+
+# Editors/OS
+.vscode/
+.DS_Store
+Thumbs.db
