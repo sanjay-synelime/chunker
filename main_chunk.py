@@ -6,10 +6,15 @@ from chunker.strategies import layout_aware, hierarchical, fixed_sliding, semant
 from chunker.evaluator import evaluate_strategies
 
 import sys, io
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
-else:
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+# Configure UTF-8 output only when running as a script
+
+if __name__ == "__main__":
+
+    if hasattr(sys.stdout, "reconfigure"):
+
+        sys.stdout.reconfigure(
+            encoding="utf-8"
+        )
 
 
 STRATEGY_MAP = {
